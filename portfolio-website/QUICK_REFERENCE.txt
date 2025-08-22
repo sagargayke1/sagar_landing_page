@@ -1,0 +1,171 @@
+================================================================================
+                            QUICK REFERENCE GUIDE
+================================================================================
+
+MOST COMMON COMMANDS FOR REACT PORTFOLIO PROJECT
+
+================================================================================
+                            SETUP FROM GITHUB
+================================================================================
+
+1. CLONE REPOSITORY:
+   git clone https://github.com/YOUR_USERNAME/portfolio-website.git
+   cd portfolio-website
+
+2. INSTALL DEPENDENCIES:
+   npm install
+
+3. START DEVELOPMENT SERVER:
+   npm start
+   # Opens http://localhost:3000
+
+================================================================================
+                            DAILY DEVELOPMENT COMMANDS
+================================================================================
+
+START PROJECT:
+cd portfolio-website
+npm start
+
+INSTALL NEW PACKAGE:
+npm install package-name
+
+UPDATE DEPENDENCIES:
+npm update
+
+BUILD FOR PRODUCTION:
+npm run build
+
+TEST BUILD LOCALLY:
+npm install -g serve
+serve -s build
+
+================================================================================
+                            COMMON FIXES
+================================================================================
+
+PORT 3000 BUSY:
+npm start -- --port 3001
+
+NODE MODULES ISSUES:
+rm -rf node_modules package-lock.json
+npm install
+
+CLEAR NPM CACHE:
+npm cache clean --force
+
+KILL NODE PROCESSES:
+# Windows:
+taskkill /f /im node.exe
+
+# Mac/Linux:
+killall node
+
+================================================================================
+                            FILE LOCATIONS FOR EDITING
+================================================================================
+
+PERSONAL INFO:
+src/components/Hero.js          # Name, title, social links
+src/components/About.js         # Personal background
+src/components/Contact.js       # Contact information
+
+PROJECT DATA:
+src/components/Projects.js      # Add/edit projects
+
+SKILLS/TECHNOLOGIES:
+src/components/Skills.js        # Technical skills
+
+BLOG POSTS:
+src/components/Blog.js          # Blog content
+
+STYLING:
+src/index.css                   # Global styles
+src/components/*.css            # Component styles
+
+================================================================================
+                            TROUBLESHOOTING QUICK FIXES
+================================================================================
+
+WEBSITE WON'T START:
+1. Check you're in portfolio-website directory
+2. Run: npm install
+3. Run: npm start
+4. Check console for errors
+
+MODULE NOT FOUND:
+1. Check import statement spelling
+2. Install missing package: npm install package-name
+3. Restart server: Ctrl+C then npm start
+
+STYLING BROKEN:
+1. Check CSS import in component
+2. Clear browser cache (Ctrl+Shift+R)
+3. Check CSS syntax errors
+
+BUILD FAILS:
+1. Fix all console warnings
+2. Remove unused imports
+3. Check file paths are correct
+
+================================================================================
+                            DEPLOYMENT QUICK STEPS
+================================================================================
+
+VERCEL (RECOMMENDED):
+1. Push to GitHub
+2. Go to vercel.com
+3. Import repository
+4. Deploy automatically
+
+GITHUB PAGES:
+1. npm install --save-dev gh-pages
+2. Add to package.json: "homepage": "https://username.github.io/repo-name"
+3. npm run deploy
+
+NETLIFY:
+1. npm run build
+2. Drag build folder to netlify.com
+3. Or connect GitHub repository
+
+================================================================================
+                            EMERGENCY COMMANDS
+================================================================================
+
+COMPLETE RESET:
+rm -rf node_modules package-lock.json
+npm cache clean --force
+npm install
+npm start
+
+FORCE STOP ALL NODE:
+# Windows:
+taskkill /f /im node.exe
+
+# Mac/Linux:
+sudo killall node
+
+CHECK WHAT'S RUNNING ON PORT:
+# Windows:
+netstat -ano | findstr :3000
+
+# Mac/Linux:
+lsof -i :3000
+
+================================================================================
+                            CONTACT FOR HELP
+================================================================================
+
+IF STUCK:
+1. Check PROJECT_DOCUMENTATION.txt for detailed guide
+2. Search error message on Google/Stack Overflow
+3. Check React documentation: https://reactjs.org/docs
+4. Create React App docs: https://create-react-app.dev/docs
+
+COMMON ERROR SEARCHES:
+"Module not found React"
+"npm start port 3000 busy"
+"React compilation failed"
+"Cannot resolve dependency"
+
+================================================================================ 
